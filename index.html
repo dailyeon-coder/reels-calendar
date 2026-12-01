@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>@dailyeon 2026 릴스·피드 캘린더</title>
+<title>@dailyeon 릴스·피드 캘린더</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -194,11 +194,20 @@
     <div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div>
   </div>
   <div class="grid" id="grid"></div>
-  <div class="footer-note" id="footerNote">@dailyeon · 2026년 릴스·피드 캘린더 (클릭하면 인스타로 이동)</div>
+  <div class="footer-note" id="footerNote">@dailyeon · 릴스·피드 캘린더 (클릭하면 인스타로 이동)</div>
 
 <script>
-const POSTS = {"2026-01-07":[{"ad":false,"img":"img/2026-01-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DTNNJ1_k5mH/"}],"2026-01-08":[{"ad":true,"img":"img/2026-01-08.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DTP7kZBkwFy/"}],"2026-01-14":[{"ad":true,"img":"img/2026-01-14.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DTfOvqvEy5J/"}],"2026-01-20":[{"ad":true,"img":"img/2026-01-20.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DTufvZFk5NX/"}],"2026-01-24":[{"ad":false,"img":"img/2026-01-24.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DT4zC06Ex13/"}],"2026-02-02":[{"ad":false,"img":"img/2026-02-02.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DUQe_nok6vu/"}],"2026-02-08":[{"ad":false,"img":"img/2026-02-08.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DUfOJqkE6As/"}],"2026-02-13":[{"ad":true,"img":"img/2026-02-13.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DUsdjTjk4af/"}],"2026-02-20":[{"ad":false,"img":"img/2026-02-20.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DU98dTtE1PV/"}],"2026-02-23":[{"ad":true,"img":"img/2026-02-23.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DVGNnrIk1Ug/"}],"2026-02-28":[{"ad":false,"img":"img/2026-02-28.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DVSLXIck2a-/"}],"2026-03-01":[{"ad":false,"img":"img/2026-03-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DVV0kXxE6iD/"}],"2026-03-03":[{"ad":false,"img":"img/2026-03-03.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DVbKz9fE3QE/"}],"2026-03-10":[{"ad":false,"img":"img/2026-03-10.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DVs2Ikck-uP/"},{"ad":false,"img":"img/2026-03-10b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DVsHXaME8w4/"}],"2026-03-15":[{"ad":false,"img":"img/2026-03-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DV5nGBHjvEe/"}],"2026-03-16":[{"ad":true,"img":"img/2026-03-16.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DV8PLJpE-DX/"}],"2026-03-21":[{"ad":false,"img":"img/2026-03-21.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DWIx2fUjux2/"}],"2026-03-23":[{"ad":true,"img":"img/2026-03-23.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWOJkKVDsVt/"}],"2026-03-24":[{"ad":false,"img":"img/2026-03-24.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWQwJ0SE187/"}],"2026-03-25":[{"ad":false,"img":"img/2026-03-25.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DWTjnP-k_xI/"}],"2026-03-30":[{"ad":true,"img":"img/2026-03-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWgR0hbCT4J/"}],"2026-04-01":[{"ad":false,"img":"img/2026-04-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWl4XI9CT1V/"}],"2026-04-02":[{"ad":true,"img":"img/2026-04-02.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWn19FBDjGl/"}],"2026-04-03":[{"ad":false,"img":"img/2026-04-03.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWpza_4CZfQ/"}],"2026-04-04":[{"ad":true,"img":"img/2026-04-04.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWtMzI0iehK/"}],"2026-04-05":[{"ad":true,"img":"img/2026-04-05.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWv50kuiV-6/"}],"2026-04-06":[{"ad":true,"img":"img/2026-04-06.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DWyPKYJCann/"}],"2026-04-07":[{"ad":true,"img":"img/2026-04-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DW05PiFCUcb/"}],"2026-04-08":[{"ad":true,"img":"img/2026-04-08.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DW3cj74iXjj/"}],"2026-04-09":[{"ad":true,"img":"img/2026-04-09.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DW5votfjqoK/"}],"2026-04-12":[{"ad":true,"img":"img/2026-04-12.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXB6ZBKCWWc/"}],"2026-04-13":[{"ad":true,"img":"img/2026-04-13.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXEQx3RCXJN/"},{"ad":false,"img":"img/2026-04-13b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXEtH__CaV8/"}],"2026-04-15":[{"ad":true,"img":"img/2026-04-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXJB4gBCelW/"}],"2026-04-16":[{"ad":true,"img":"img/2026-04-16.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXMQpcBiUUc/"}],"2026-04-17":[{"ad":true,"img":"img/2026-04-17.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXN8ZRUiaSh/"}],"2026-04-20":[{"ad":true,"img":"img/2026-04-20.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXVpsq_CQgd/"}],"2026-04-21":[{"ad":false,"img":"img/2026-04-21.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXYYgMokrb5/"}],"2026-04-22":[{"ad":false,"img":"img/2026-04-22.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DXbRz2TjkMs/"}],"2026-04-30":[{"ad":true,"img":"img/2026-04-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXvbSl-pEQH/"},{"ad":true,"img":"img/2026-04-30b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXwZbZLphO3/"}],"2026-05-01":[{"ad":true,"img":"img/2026-05-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DXyjfZlOKXS/"}],"2026-05-06":[{"ad":true,"img":"img/2026-05-06.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DX_swDVJ6Tc/"}],"2026-05-07":[{"ad":true,"img":"img/2026-05-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYCELoOJLY_/"}],"2026-05-10":[{"ad":true,"img":"img/2026-05-10.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYJhnuVJIYv/"}],"2026-05-11":[{"ad":true,"img":"img/2026-05-11.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYMrVjMpPVC/"}],"2026-05-13":[{"ad":true,"img":"img/2026-05-13.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYSA6qUJbb8/"}],"2026-05-14":[{"ad":false,"img":"img/2026-05-14.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYUEjNVJHN2/"}],"2026-05-15":[{"ad":false,"img":"img/2026-05-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYW6rPepNLR/"}],"2026-05-18":[{"ad":true,"img":"img/2026-05-18.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYdshlQpfmu/"}],"2026-05-19":[{"ad":true,"img":"img/2026-05-19.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYgTR4zJd1W/"}],"2026-05-20":[{"ad":false,"img":"img/2026-05-20.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYjom-CJ5Pt/"}],"2026-05-21":[{"ad":false,"img":"img/2026-05-21.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYmQ2yYp1m9/"}],"2026-05-22":[{"ad":true,"img":"img/2026-05-22.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYoCkUOJG_-/"}],"2026-05-24":[{"ad":false,"img":"img/2026-05-24.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DYuAVWrmf4U/"}],"2026-05-26":[{"ad":true,"img":"img/2026-05-26.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DYyX5oZp_yp/"}],"2026-05-27":[{"ad":true,"img":"img/2026-05-27.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY1lbAFp8RC/"}],"2026-05-28":[{"ad":true,"img":"img/2026-05-28.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY4VVH0pdaj/"},{"ad":true,"img":"img/2026-05-28b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY4pMKvpwYo/"}],"2026-05-29":[{"ad":true,"img":"img/2026-05-29.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY6zZXhp4gB/"}],"2026-05-30":[{"ad":true,"img":"img/2026-05-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY8O0nsTVCA/"}],"2026-05-31":[{"ad":true,"img":"img/2026-05-31.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY_GZQ3J_A3/"},{"ad":false,"img":"img/2026-05-31b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DY__UXHpq1a/"}],"2026-06-01":[{"ad":false,"img":"img/2026-06-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZC4FT8JSiO/"},{"ad":true,"img":"img/2026-06-01b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZCYo10J0un/"}],"2026-06-02":[{"ad":true,"img":"img/2026-06-02.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZFizonJdtw/"}],"2026-06-03":[{"ad":true,"img":"img/2026-06-03.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZHuHospV87/"}],"2026-06-05":[{"ad":true,"img":"img/2026-06-05.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZL94hepvzT/"},{"ad":true,"img":"img/2026-06-05b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZM2GaPpJOl/"}],"2026-06-07":[{"ad":true,"img":"img/2026-06-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZSbHq7JLy2/"}],"2026-06-13":[{"ad":true,"img":"img/2026-06-13.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZhc2-BJdZM/"}],"2026-06-15":[{"ad":true,"img":"img/2026-06-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZmoY-_Jtj9/"}],"2026-06-17":[{"ad":false,"img":"img/2026-06-17.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZriufKp2k1/"}],"2026-06-23":[{"ad":false,"img":"img/2026-06-23.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DZ7ehvUyNnm/"}],"2026-06-25":[{"ad":true,"img":"img/2026-06-25.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaAbRMrpMq8/"}],"2026-06-26":[{"ad":true,"img":"img/2026-06-26.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaDANwiJBw_/"}],"2026-06-29":[{"ad":false,"img":"img/2026-06-29.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DaKUzKZmYjc/"}],"2026-06-30":[{"ad":true,"img":"img/2026-06-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaNG0CRpMJx/"}],"2026-07-01":[{"ad":true,"img":"img/2026-07-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaPrnMUp4NR/"}],"2026-07-02":[{"ad":true,"img":"img/2026-07-02.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaSlMizp0Lu/"}],"2026-07-04":[{"ad":false,"img":"img/2026-07-04.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DaXsLTkpCTM/"}],"2026-07-05":[{"ad":false,"img":"img/2026-07-05.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DaaZP0wGbHd/"}],"2026-07-11":[{"ad":true,"img":"img/2026-07-11.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dap3cGupRat/"}],"2026-07-15":[{"ad":false,"img":"img/2026-07-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DazBTOOJR2m/"}],"2026-07-17":[{"ad":false,"img":"img/2026-07-17.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Da5Uu3zJqsP/"}],"2026-07-22":[{"ad":true,"img":"img/2026-07-22.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbEyzFApiih/"},{"ad":false,"img":"img/2026-07-22b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbF2rsLp8S3/"}],"2026-07-23":[{"ad":true,"img":"img/2026-07-23.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbIeDV3pbAN/"}],"2026-07-26":[{"ad":true,"img":"img/2026-07-26.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbPmavXJae0/"}],"2026-07-27":[{"ad":true,"img":"img/2026-07-27.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbS1gFmpwoe/"}],"2026-07-30":[{"ad":true,"img":"img/2026-07-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbakVpVp9Qi/"}],"2026-08-01":[{"ad":false,"img":"img/2026-08-01.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/Dbdm53yGUoT/"}],"2026-08-07":[{"ad":true,"img":"img/2026-08-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DbuuWVKJNNW/"}],"2026-08-10":[{"ad":false,"img":"img/2026-08-10.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Db0tqxOp0hE/"},{"ad":true,"img":"img/2026-08-10b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Db26wcJprV3/"}],"2026-08-11":[{"ad":true,"img":"img/2026-08-11.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Db4W7n3BbDo/"}],"2026-08-12":[{"ad":true,"img":"img/2026-08-12.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Db7G39jpcTK/"}],"2026-08-13":[{"ad":true,"img":"img/2026-08-13.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Db-XVCsSSFH/"}],"2026-08-14":[{"ad":true,"img":"img/2026-08-14.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcBTLvopOVi/"}],"2026-08-15":[{"ad":false,"img":"img/2026-08-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcDouJopVAz/"}],"2026-08-21":[{"ad":true,"img":"img/2026-08-21.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcTYFR8pOvG/"}],"2026-08-27":[{"ad":true,"img":"img/2026-08-27.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DchtRQ7pPwH/"},{"ad":true,"img":"img/2026-08-27b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcidtMmJqoX/"}],"2026-08-29":[{"ad":true,"img":"img/2026-08-29.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dcmm7rMpqdb/"}],"2026-09-01":[{"ad":true,"img":"img/2026-09-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcvuxgEppOw/"}],"2026-09-02":[{"ad":true,"img":"img/2026-09-02.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DcyMGaUpG34/"}],"2026-09-04":[{"ad":false,"img":"img/2026-09-04.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/Dc3SZqcpw3j/"}],"2026-09-07":[{"ad":true,"img":"img/2026-09-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dc--3jypGvT/"}],"2026-09-08":[{"ad":false,"img":"img/2026-09-08.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DdAw_9HH_I4/"},{"ad":false,"img":"img/2026-09-08b.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DdB8wTWHwmi/"}],"2026-09-09":[{"ad":true,"img":"img/2026-09-09.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DdEBE8ap22q/"}],"2026-09-17":[{"ad":false,"img":"img/2026-09-17.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DdYZyCmpZqT/"}],"2026-09-19":[{"ad":false,"img":"img/2026-09-19.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Ddcx7dfhQ4Q/"}],"2026-09-21":[{"ad":true,"img":"img/2026-09-21.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Ddi12R2p9Rd/"}],"2026-09-23":[{"ad":false,"img":"img/2026-09-23.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DdndvEIn_PK/"}],"2026-09-28":[{"ad":true,"img":"img/2026-09-28.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dd05GOJpP5w/"}],"2026-09-29":[{"ad":true,"img":"img/2026-09-29.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dd3x0PdJ1K5/"}],"2026-10-01":[{"ad":false,"img":"img/2026-10-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Dd8m27FJe61/"}],"2026-10-03":[{"ad":true,"img":"img/2026-10-03.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeBt1NxJDkr/"}],"2026-10-04":[{"ad":true,"img":"img/2026-10-04.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeD_I_gJcKr/"}],"2026-10-05":[{"ad":true,"img":"img/2026-10-05.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeHBGNdpXLJ/"}],"2026-10-06":[{"ad":true,"img":"img/2026-10-06.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeJVfPFJLM3/"}],"2026-10-07":[{"ad":true,"img":"img/2026-10-07.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeLWkYyJrJQ/"}],"2026-10-08":[{"ad":false,"img":"img/2026-10-08.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeMoqJKJhjb/"}],"2026-10-09":[{"ad":false,"img":"img/2026-10-09.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeRKzNOJiuc/"}],"2026-10-11":[{"ad":false,"img":"img/2026-10-11.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DeWG4EPJaFB/"}],"2026-10-12":[{"ad":false,"img":"img/2026-10-12.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DeYqJSumSGo/"}],"2026-10-15":[{"ad":true,"img":"img/2026-10-15.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DegfkyzpKUT/"}],"2026-10-16":[{"ad":true,"img":"img/2026-10-16.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DejUA8bpvDo/"}],"2026-10-21":[{"ad":true,"img":"img/2026-10-21.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DevvnA9J2d-/"}],"2026-10-23":[{"ad":true,"img":"img/2026-10-23.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/De08cSyJxzf/"},{"ad":true,"img":"img/2026-10-23b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/De1mCDTJbt_/"}],"2026-10-24":[{"ad":true,"img":"img/2026-10-24.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/De3-bNUmVJU/"}],"2026-10-27":[{"ad":true,"img":"img/2026-10-27.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/De_eVWgpsf5/"}],"2026-10-28":[{"ad":true,"img":"img/2026-10-28.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DfB31p7JYjG/"},{"ad":false,"img":"img/2026-10-28b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DfCdk_2pDMw/"}],"2026-10-29":[{"ad":true,"img":"img/2026-10-29.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DfEeK0cpAKG/"}],"2026-10-30":[{"ad":true,"img":"img/2026-10-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DfHXb2Spcf1/"}],"2026-11-02":[{"ad":false,"img":"img/2026-11-02.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DfOg3nUmbxr/"}],"2026-11-06":[{"ad":false,"img":"img/2026-11-06.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/DfZDDMbJaXh/"}],"2026-11-09":[{"ad":false,"img":"img/2026-11-09.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DfhcX1PpRwu/"}],"2026-11-19":[{"ad":true,"img":"img/2026-11-19.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/Df6tXzzplyz/"}],"2026-11-20":[{"ad":true,"img":"img/2026-11-20.jpg","type":"피드","url":"https://www.instagram.com/dailyeon/p/Df9IP0zHywA/"}],"2026-11-27":[{"ad":true,"img":"img/2026-11-27.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DgPdEHlpLP_/"}],"2026-11-30":[{"ad":true,"img":"img/2026-11-30.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DgV_z1vuG1l/"},{"ad":true,"img":"img/2026-11-30b.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DgXQ2e9JlHq/"}],"2026-12-01":[{"ad":false,"img":"img/2026-12-01.jpg","type":"릴스","url":"https://www.instagram.com/dailyeon/reel/DgZo8JrJ4_k/"}]};
-let currentMonth = 12; // 1 ~ 12
+// 이 파일(index.html / 2027.html)은 posts.json을 불러와 렌더링합니다.
+// 두 파일의 차이는 아래 두 기본 진입값뿐입니다.
+const DEFAULT_YEAR = 2026;
+const DEFAULT_MONTH = 12;
+
+const MIN_YEAR = 2026, MIN_MONTH = 1;
+const MAX_YEAR = 2027, MAX_MONTH = 12;
+
+let POSTS = {};
+let currentYear = DEFAULT_YEAR;
+let currentMonth = DEFAULT_MONTH;
 
 const grid = document.getElementById('grid');
 const monthTitle = document.getElementById('monthTitle');
@@ -206,15 +215,44 @@ const prevBtn = document.getElementById('prevBtn');
 const nextBtn = document.getElementById('nextBtn');
 const footerNote = document.getElementById('footerNote');
 
-function render(month) {
+const pad = (n) => String(n).padStart(2, '0');
+
+function isBeforeMin(y, m) { return y < MIN_YEAR || (y === MIN_YEAR && m < MIN_MONTH); }
+function isAfterMax(y, m) { return y > MAX_YEAR || (y === MAX_YEAR && m > MAX_MONTH); }
+
+function statsFor(year, month) {
+  const prefix = `${year}-`;
+  let monthCount = 0, monthReels = 0, monthFeeds = 0, monthAds = 0;
+  let yearTotal = 0, yearReels = 0, yearFeeds = 0, yearAds = 0;
+  for (const key of Object.keys(POSTS)) {
+    const list = POSTS[key];
+    if (!Array.isArray(list)) continue;
+    if (!key.startsWith(prefix)) continue;
+    for (const p of list) {
+      yearTotal++;
+      if (p.type === '릴스') yearReels++; else yearFeeds++;
+      if (p.ad) yearAds++;
+      if (month && key.startsWith(`${year}-${pad(month)}-`)) {
+        monthCount++;
+        if (p.type === '릴스') monthReels++; else monthFeeds++;
+        if (p.ad) monthAds++;
+      }
+    }
+  }
+  return { monthCount, monthReels, monthFeeds, monthAds, yearTotal, yearReels, yearFeeds, yearAds };
+}
+
+function render(year, month) {
+  currentYear = year;
   currentMonth = month;
-  monthTitle.textContent = `2026년 ${month}월`;
-  prevBtn.disabled = month <= 1;
-  nextBtn.disabled = month >= 12;
+  monthTitle.textContent = `${year}년 ${month}월`;
+  prevBtn.disabled = (year === MIN_YEAR && month === MIN_MONTH);
+  nextBtn.disabled = (year === MAX_YEAR && month === MAX_MONTH);
+
   grid.innerHTML = '';
 
-  const firstDow = new Date(2026, month - 1, 1).getDay();
-  const daysInMonth = new Date(2026, month, 0).getDate();
+  const firstDow = new Date(year, month - 1, 1).getDay();
+  const daysInMonth = new Date(year, month, 0).getDate();
 
   for (let i = 0; i < firstDow; i++) {
     const empty = document.createElement('div');
@@ -222,27 +260,17 @@ function render(month) {
     grid.appendChild(empty);
   }
 
-  let monthCount = 0;
-  let monthReels = 0;
-  let monthFeeds = 0;
-  let monthAds = 0;
   for (let d = 1; d <= daysInMonth; d++) {
-    const key = `2026-${String(month).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    const key = `${year}-${pad(month)}-${pad(d)}`;
     const dow = (firstDow + d - 1) % 7;
     const list = POSTS[key] || [];
-    monthCount += list.length;
-    for (const p of list) {
-      if (p.type === '릴스') monthReels++;
-      else monthFeeds++;
-      if (p.ad) monthAds++;
-    }
 
     if (list.length >= 2) {
       const cell = document.createElement('div');
       cell.className = 'cell has-post split' + (dow === 0 ? ' sun' : dow === 6 ? ' sat' : '');
       cell.innerHTML = list.slice(0, 2).map(p => `
         <a class="half" href="${p.url}" target="_blank" rel="noopener noreferrer">
-          <img src="${p.img}" alt="${key}" />
+          <img src="${p.img}" alt="${key}" loading="lazy" />
           ${p.ad ? '<span class="ad-badge">광고</span>' : ''}
           <span class="reels-dot">${p.type}</span>
         </a>
@@ -256,7 +284,7 @@ function render(month) {
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
       a.innerHTML = `
-        <img src="${p.img}" alt="${key}" />
+        <img src="${p.img}" alt="${key}" loading="lazy" />
         ${p.ad ? '<span class="ad-badge">광고</span>' : ''}
         <span class="reels-dot">${p.type}</span>
         <span class="day-num">${d}</span>
@@ -278,17 +306,51 @@ function render(month) {
     grid.appendChild(empty);
   }
 
-  const allPosts = Object.values(POSTS).flat();
-  const yearTotal = allPosts.length;
-  const yearReels = allPosts.filter(p => p.type === '릴스').length;
-  const yearFeeds = allPosts.filter(p => p.type === '피드').length;
-  const yearAds = allPosts.filter(p => p.ad).length;
-  footerNote.innerHTML = `<div>2026년 ${month}월 · 총 ${monthCount}건 (릴스 ${monthReels}건 · 피드 ${monthFeeds}건 · 광고 ${monthAds}건)</div><div style="margin-top:4px;color:#aaa;">2026년 전체 ${yearTotal}건 · 릴스 ${yearReels}건 · 피드 ${yearFeeds}건 · 광고 ${yearAds}건</div>`;
+  const s = statsFor(year, month);
+  footerNote.innerHTML = `<div>${year}년 ${month}월 · 총 ${s.monthCount}건 (릴스 ${s.monthReels}건 · 피드 ${s.monthFeeds}건 · 광고 ${s.monthAds}건)</div><div style="margin-top:4px;color:#aaa;">${year}년 전체 ${s.yearTotal}건 · 릴스 ${s.yearReels}건 · 피드 ${s.yearFeeds}건 · 광고 ${s.yearAds}건</div>`;
 }
 
-prevBtn.onclick = () => { if (currentMonth > 1) render(currentMonth - 1); };
-nextBtn.onclick = () => { if (currentMonth < 12) render(currentMonth + 1); };
-render(12);
+function go(delta) {
+  let y = currentYear, m = currentMonth + delta;
+  if (m < 1) { y -= 1; m = 12; }
+  if (m > 12) { y += 1; m = 1; }
+  if (y < MIN_YEAR || (y === MIN_YEAR && m < MIN_MONTH)) return;
+  if (y > MAX_YEAR || (y === MAX_YEAR && m > MAX_MONTH)) return;
+  render(y, m);
+  const url = new URL(window.location.href);
+  url.searchParams.set('year', y);
+  url.searchParams.set('month', m);
+  history.replaceState(null, '', url);
+}
+
+prevBtn.onclick = () => go(-1);
+nextBtn.onclick = () => go(1);
+
+function initialView() {
+  const q = new URLSearchParams(window.location.search);
+  const qy = parseInt(q.get('year'), 10);
+  const qm = parseInt(q.get('month'), 10);
+  let y = DEFAULT_YEAR, m = DEFAULT_MONTH;
+  if (Number.isInteger(qy) && Number.isInteger(qm) && qm >= 1 && qm <= 12 && !isBeforeMin(qy, qm) && !isAfterMax(qy, qm)) {
+    y = qy; m = qm;
+  }
+  return { y, m };
+}
+
+(async function init() {
+  const v = initialView();
+  render(v.y, v.m);
+  try {
+    const res = await fetch('posts.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    POSTS = (data && typeof data === 'object' && !Array.isArray(data)) ? data : {};
+  } catch (err) {
+    console.warn('posts.json 로드 실패, 빈 데이터로 표시합니다:', err);
+    POSTS = {};
+  }
+  render(currentYear, currentMonth);
+})();
 </script>
 </body>
 </html>
