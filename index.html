@@ -206,6 +206,7 @@ const MIN_YEAR = 2026, MIN_MONTH = 1;
 const MAX_YEAR = 2027, MAX_MONTH = 12;
 
 let POSTS = {};
+let loaded = false;
 let currentYear = DEFAULT_YEAR;
 let currentMonth = DEFAULT_MONTH;
 
@@ -306,6 +307,10 @@ function render(year, month) {
     grid.appendChild(empty);
   }
 
+  if (!loaded) {
+    footerNote.innerHTML = '<div>불러오는 중…</div>';
+    return;
+  }
   const s = statsFor(year, month);
   footerNote.innerHTML = `<div>${year}년 ${month}월 · 총 ${s.monthCount}건 (릴스 ${s.monthReels}건 · 피드 ${s.monthFeeds}건 · 광고 ${s.monthAds}건)</div><div style="margin-top:4px;color:#aaa;">${year}년 전체 ${s.yearTotal}건 · 릴스 ${s.yearReels}건 · 피드 ${s.yearFeeds}건 · 광고 ${s.yearAds}건</div>`;
 }
@@ -349,6 +354,7 @@ function initialView() {
     console.warn('posts.json 로드 실패, 빈 데이터로 표시합니다:', err);
     POSTS = {};
   }
+  loaded = true;
   render(currentYear, currentMonth);
 })();
 </script>
